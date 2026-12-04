@@ -2,7 +2,7 @@
   "name": "thyreon-frontend",
   "version": "1.0.0",
   "private": true,
-  "author": "JWD",
+  "author": "FCI Devel",
   "description": "Frontend for Thyreon, a monitoring and alerting system for WordPress websites.",
   "scripts": {
     "dev": "next dev",

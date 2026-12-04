@@ -5,7 +5,7 @@ export const dosis = Dosis({
   weight: ["200", "300", "400", "500", "600", "700", "800"],
   style: ["normal"],
   subsets: ["latin"],
-  variable: "--font-jwd-dosis",
+  variable: "--font-fci-dosis",
   display: "swap",
 });
 
@@ -13,7 +13,7 @@ const albertsans = Albert_Sans({
   subsets: ["latin"],
   weight: ["200", "300", "400", "500", "600", "700", "800"],
   style: ["normal", "italic"],
-  variable: "--font-jwd-albertsans",
+  variable: "--font-fci-albertsans",
   display: "swap",
 });
 

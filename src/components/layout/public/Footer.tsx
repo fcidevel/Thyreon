@@ -14,10 +14,10 @@ import { memo } from "react";
     <section className={css.section}>
       <div className={css.content}>
         <div className={css.left}>
-          <div className={css.jwdlogo}>
+          <div className={css.fcilogo}>
             <Image
               src={mode !== "dark" ? darkLogo : lightLogo}
-              alt="FCI"
+              alt="FCI logo"
               width={24}
               height={24}
               className="z-10"
@@ -25,7 +25,7 @@ import { memo } from "react";
             />
           </div>
 
-          <div className={css.jwdinfo}>
+          <div className={css.fciinfo}>
             <span>© {new Date().getFullYear()} FCI Devel.</span>
             <span>All rights reserved.</span>
           </div>

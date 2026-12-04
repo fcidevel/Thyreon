@@ -15,7 +15,7 @@
   @apply flex items-center gap-4 text-xs;
 }
 
-.jwdlogo {
+.fcilogo {
   @apply flex border-r dark:border-white/10 border-black/25 pr-4;
 }
 
@@ -23,6 +23,6 @@
   @apply opacity-70;
 }
 
-.jwdinfo {
+.fciinfo {
   @apply flex flex-col textxxs leading-3 opacity-70;
 }

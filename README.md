@@ -6,7 +6,7 @@
 
 _WordPress Maintenance Made Easy_
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://thyreon.jwd-apps.com)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://thyreon.fcidevel.com/)
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-black)
 ![React 19](https://img.shields.io/badge/React-19-61DAFB)
 ![TypeScript 5.9](https://img.shields.io/badge/TypeScript-5.9-3178C6)
