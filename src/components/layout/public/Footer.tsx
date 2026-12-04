@@ -2,8 +2,8 @@
 
 import { useColorScheme } from "@mui/material/styles";
 import css from "@/styles/layout/public/Footer.module.css";
-import lightLogo from "../../../../public/images/jwd_light.png";
-import darkLogo from "../../../../public/images/jwd_dark.png";
+import lightLogo from "../../../../public/images/fci-logo-white.png";
+import darkLogo from "../../../../public/images/fci-logo-darkgrey.png";
 import Image from "next/image";
 import { memo } from "react";
 
@@ -17,16 +17,16 @@ import { memo } from "react";
           <div className={css.jwdlogo}>
             <Image
               src={mode !== "dark" ? darkLogo : lightLogo}
-              alt="JWD"
-              width={32}
-              height={32}
+              alt="FCI"
+              width={24}
+              height={24}
               className="z-10"
               priority
             />
           </div>
 
           <div className={css.jwdinfo}>
-            <span>© {new Date().getFullYear()} JordacheWD.</span>
+            <span>© {new Date().getFullYear()} FCI Devel.</span>
             <span>All rights reserved.</span>
           </div>
         </div>
