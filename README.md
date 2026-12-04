@@ -11,7 +11,7 @@ _WordPress Maintenance Made Easy_
 ![React 19](https://img.shields.io/badge/React-19-61DAFB)
 ![TypeScript 5.9](https://img.shields.io/badge/TypeScript-5.9-3178C6)
 ![MUI 7](https://img.shields.io/badge/MUI-7-007FFF)
-[![Secret scan](https://github.com/fcidevel/Thyreon-FrontEnd/actions/workflows/gitleaks.yml/badge.svg?branch=main)](https://github.com/fcidevel/Thyreon-FrontEnd/actions/workflows/gitleaks.yml)
+[![Secret scan](https://github.com/fcidevel/Thyreon/actions/workflows/gitleaks.yml/badge.svg?branch=main)](https://github.com/fcidevel/Thyreon/actions/workflows/gitleaks.yml)
 
 </div>
 
